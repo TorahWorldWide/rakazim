@@ -1,0 +1,95 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>השלמת פרטי רכזים</title>
+<style>
+:root{--bg:#08090a;--panel:#0f1011;--surf:#191a1b;--ink:#f7f8f8;--ink2:#d0d6e0;--ink3:#8a8f98;--line:rgba(255,255,255,.1);--acc:#8583ff;--brand:#5e6ad2;--green:#3ddc97;--amber:#f2c94c;--red:#ff7b7b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Heebo",-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:620px;margin:0 auto;padding:16px 12px 60px}h1{font-size:21px;margin:0 0 4px}.sub{color:var(--ink3);font-size:14px;margin:0 0 14px}
+.card{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:14px;margin-bottom:12px}.card.done{opacity:.6}
+.top{display:flex;align-items:baseline;gap:8px}.top b{font-size:17px;flex:1}.st{font-size:13px;color:var(--ink3);white-space:nowrap}.st.g{color:var(--green)}.st.a{color:var(--amber)}
+.ph{color:var(--ink3);font-size:14px;direction:ltr;unicode-bidi:embed}.need{margin:6px 0 0;color:var(--amber);font-size:15px}.hint{margin:4px 0 0;color:var(--ink3);font-size:14px}
+.row{display:flex;gap:8px;margin-top:12px}.row>*{flex:1}
+a.b,button{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:10px;border:1px solid var(--line);background:var(--surf);color:var(--ink);font:inherit;font-size:15px;font-weight:600;text-decoration:none;cursor:pointer;padding:0 10px}
+.wa{background:#1f7a4d!important;border-color:#1f7a4d!important}.pri{background:var(--brand);border-color:var(--brand)}
+.marks button{min-height:40px;font-size:14px;font-weight:500;color:var(--ink2)}.marks button.on{border-color:var(--amber);color:var(--amber)}
+details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}summary{cursor:pointer;color:var(--acc);font-size:15px;font-weight:600}
+.say{margin:10px 0 0;padding-inline-start:10px;border-inline-start:3px solid var(--brand);color:var(--ink2)}.say i{display:block;font-style:normal;color:var(--ink3);font-size:13px}
+label{display:block;margin-top:10px;font-size:14px;color:var(--ink3)}input,select{display:block;width:100%;height:46px;margin-top:4px;border-radius:10px;border:1px solid var(--line);background:#050506;color:var(--ink);font:inherit;padding:0 12px}
+.msg{min-height:20px;margin:8px 0 0;font-size:14px;color:var(--red)}h2{font-size:15px;color:var(--ink3);margin:24px 2px 10px}
+</style></head><body><main>
+<div id="login" hidden><h1>כניסה</h1><p class="sub">אותם שם משתמש וסיסמה של אתר הרכזים.</p><input id="lu" autocomplete="username" placeholder="שם משתמש" autocapitalize="off"><input id="lp" type="password" autocomplete="current-password" placeholder="סיסמה" style="margin-top:8px"><div class="row"><button class="pri" id="lgo">כניסה</button></div><p class="msg" id="lm"></p></div>
+<div id="app" hidden><h1>השלמת פרטי רכזים</h1><p class="sub" id="sum"></p><div id="open"></div><h2 id="dh" hidden>הושלמו</h2><div id="done"></div></div><p id="load" class="sub">טוען...</p>
+</main><script id="items" type="application/octet-stream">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</script><script>
+(() => {
+const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS = {get: k => { try { return localStorage.getItem(k) || '' } catch(e) { return '' } }, set: (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k) } catch(e) {} }};
+const H = 'https://rakazim-edits.tomer-shaked.workers.dev/', q = new URLSearchParams(location.search).get('slot') || '', SLOT = /^test_[a-z0-9_]{1,30}$/.test(q) ? q : 'live';
+const b64 = s => Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0));
+const key = u => crypto.subtle.importKey('raw', b64(K), 'AES-GCM', false, [u]);
+async function decr(t){ const r = b64(t.trim()); return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM', iv:r.slice(0,12)}, await key('decrypt'), r.slice(12)))); }
+async function encr(o){ const iv = crypto.getRandomValues(new Uint8Array(12)), c = new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM', iv}, await key('encrypt'), new TextEncoder().encode(JSON.stringify(o)))), a = new Uint8Array(12 + c.length); a.set(iv); a.set(c, 12); let s = ''; for (let i = 0; i < a.length; i += 8192) s += String.fromCharCode.apply(null, a.subarray(i, i + 8192)); return btoa(s); }
+const sha = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map(x => x.toString(16).padStart(2, '0')).join('');
+let K = '', IT = [], D = null, OV = {}, M = {};
+const read = async s => { const r = await fetch(H + 's/' + s, {cache: 'no-store'}); if (!r.ok) throw 0; const j = await r.json(); return {rev: j.rev || 0, o: j.blob ? await decr(j.blob) : {}}; };
+// read the newest copy, change only our part, save; somebody saved in between -> again on top of his version
+async function change(slot, fn){
+  for (let i = 0; i < 5; i++) {
+    const c = await read(slot); fn(c.o);
+    const r = await fetch(H + 's/' + slot, {method: 'PUT', body: JSON.stringify({base: c.rev, blob: await encr(c.o)}), headers: {'Content-Type': 'application/json', 'X-W': await sha('rakazim-write:' + K), 'X-U': encodeURIComponent(LS.get('rk_u')), 'X-P': encodeURIComponent(LS.get('rk_p'))}});
+    if (r.ok) return c.o; if (r.status !== 409) throw r.status;
+  }
+  throw 0;
+}
+const fmt = p => '0' + p.slice(3, 5) + '-' + p.slice(5, 8) + '-' + p.slice(8), hm = t => new Date(t * 1000).toLocaleString('he-IL', {day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit'});
+const ST = {sent: 'נשלחה הודעה', na: 'לא ענה', dk: 'לא יודע עדיין'};
+const cur = x => (OV.people || {})[x.p];
+const isDone = x => { const o = cur(x); return x.q ? (M[x.p] || {}).s === 'ok' : !!o && (o.r === 'x' || (o.r === 'c' && !/^איש הקשר|^[\d-]+$/.test(o.n))); };
+const me = () => ({tomer: 'תומר', simcha: 'שמחה', aviner: 'אבינר'}[LS.get('rk_u')] || '');
+const ask = x => x.nn && x.na ? 'איך קוראים לך, ועל איזה אזור או עיר אתה אחראי?' : x.nn ? `אתה רשום אצלי כאיש הקשר של ${x.an}. איך קוראים לך, וזה נכון?` : 'על איזה אזור או עיר אתה אחראי?';
+const wa = x => 'https://wa.me/' + x.p + '?text=' + encodeURIComponent(x.q || `היי${x.n ? ' ' + x.n.split(' ')[0] : ''}, מדבר ${me()} מזו ארצנו. אני מסדר את רשימת הרכזים.\n${ask(x)}\nתודה רבה!`);
+function card(x){
+  const o = cur(x), m = M[x.p] || {}, d = isDone(x);
+  if (d) return `<div class="card done"><div class="top"><b>${esc(x.q ? x.n : o.n)}</b><span class="st g">${x.q ? 'טופל' : o.r === 'x' ? 'לא רכז' : 'עודכן באתר'}</span></div><span class="ph">${fmt(x.p)}</span>${x.q ? `<div class="row marks"><button data-m="" data-p="${x.p}">החזר לרשימה</button></div>` : ''}</div>`;
+  const say = x.q ? `<p class="say">${esc(x.q).replace(/\n/g, '<br>')}</p>` : `<p class="say"><i>פתיחה</i>היי${x.n ? ' ' + esc(x.n.split(' ')[0]) : ''}, מדבר ${me()} מזו ארצנו. יש לך חצי דקה?</p><p class="say"><i>השאלה</i>אני מסדר את רשימת הרכזים. ${esc(ask(x))}</p><p class="say"><i>אם לא יודע</i>אין בעיה. באיזו עיר אתה גר, ולאן אתה מגיע בימי חמישי?</p><p class="say"><i>אם הוא לא רכז</i>הבנתי, תודה. אעדכן את הרשימה.</p><p class="say"><i>סיום</i>מעולה, רשמתי. תודה רבה!</p>`;
+  const opt = D.areas.map(a => [a.id, a.name]).concat(D.cg.filter(g => !g.a && !g.h).map(g => ['cg:' + g.n, g.n])).sort((a, b) => a[1].localeCompare(b[1], 'he')).map(a => `<option value="${esc(a[0])}"${a[0] === x.a ? ' selected' : ''}>${esc(a[1])}</option>`).join('');
+  return `<div class="card" data-c="${x.p}"><div class="top"><b>${esc(x.n || (x.an ? 'איש הקשר: ' + x.an : 'חסר שם'))}</b><span class="st${m.s ? ' a' : ''}">${m.s ? ST[m.s] + ' · ' + hm(m.at) : 'עוד לא טופל'}</span></div><span class="ph">${fmt(x.p)}</span>
+<p class="need">${x.q ? esc(x.need) : 'חסר: ' + (x.nn && x.na ? 'שם ואזור' : x.nn ? 'שם' : 'אזור')}</p>${x.h ? `<p class="hint">${esc(x.h)}</p>` : ''}
+<div class="row"><a class="b wa" target="_blank" rel="noopener" data-sent="${x.p}" href="${wa(x)}">שלח וואטסאפ</a><a class="b" href="tel:+${x.p}">התקשר</a></div>
+<div class="row marks"><button data-m="na" data-p="${x.p}"${m.s === 'na' ? ' class="on"' : ''}>לא ענה</button><button data-m="${x.q ? 'ok' : 'dk'}" data-p="${x.p}"${m.s === 'dk' ? ' class="on"' : ''}>${x.q ? 'טופל' : 'לא יודע עדיין'}</button></div>
+<details><summary>מה לומר בטלפון</summary>${say}</details>
+${x.q ? '' : `<details${m.s ? ' open' : ''}><summary>קיבלתי תשובה, לעדכן באתר</summary><label>שם<input data-f="n" value="${esc(x.n || '')}" autocomplete="off"></label><label>אזור<select data-f="a"><option value="">בחר אזור</option>${opt}<option value="__o">אזור אחר, לכתוב</option></select></label><label hidden>שם האזור<input data-f="o" autocomplete="off"></label><div class="row"><button class="pri" data-save="${x.p}">שמור באתר</button><button data-not="${x.p}">הוא לא רכז</button></div><p class="msg"></p></details>`}</div>`;
+}
+function draw(){
+  const op = IT.filter(x => !isDone(x)), dn = IT.filter(isDone);
+  $('#sum').textContent = op.length ? `נשארו ${op.length} מתוך ${IT.length}. מה שתשמור כאן מתעדכן מיד באתר הרכזים.` : 'הכול הושלם.';
+  $('#open').innerHTML = op.map(card).join(''); $('#done').innerHTML = dn.map(card).join(''); $('#dh').hidden = !dn.length;
+}
+const FS = SLOT + '_fix';
+async function mark(p, s){ const v = s ? {s, by: LS.get('rk_u'), at: Math.round(Date.now() / 1000)} : null; const put = o => { if (v) o[p] = v; else delete o[p]; }; put(M); draw(); try { M = await change(FS, put); draw(); } catch(e) { $('#sum').textContent = 'הסימון לא נשמר. בדוק את האינטרנט ונסה שוב.'; } }
+async function save(p, rec, box, area){
+  const msg = box.querySelector('.msg'), bs = box.querySelectorAll('button'); bs.forEach(b => b.disabled = true); msg.textContent = 'שומר...';
+  try { OV = await change(SLOT, o => { o.v = 1; o.areas = o.areas || []; o.people = o.people || {}; o.people[p] = rec; if (area && !o.areas.some(z => z.id === area.id)) o.areas.push(area); }); draw(); }
+  catch(e) { bs.forEach(b => b.disabled = false); msg.textContent = 'השמירה נכשלה. בדוק את האינטרנט ונסה שוב.'; }
+}
+document.addEventListener('change', e => { if (e.target.dataset.f === 'a') e.target.closest('details').querySelector('[data-f=o]').parentNode.hidden = e.target.value !== '__o'; });
+document.addEventListener('click', e => {
+  const t = e.target, s = t.closest('[data-sent]'); if (s) return void setTimeout(() => mark(s.dataset.sent, 'sent'), 300);
+  if (t.dataset.m !== undefined) return mark(t.dataset.p, (M[t.dataset.p] || {}).s === t.dataset.m ? '' : t.dataset.m);
+  const p = t.dataset.save || t.dataset.not; if (!p) return;
+  const x = IT.find(i => i.p === p), box = t.closest('details'), g = f => box.querySelector(`[data-f=${f}]`).value.trim(), n = g('n'), a = g('a'), o = g('o'), msg = box.querySelector('.msg');
+  if (t.dataset.not) { if (confirm('לסמן באתר שהוא לא רכז?')) save(p, {n: n || x.n || fmt(p), t: 'אמר שהוא לא רכז' + (x.an ? ' (' + x.an + ')' : ''), a: null, r: 'x'}, box); return; }
+  if (!n) return void (msg.textContent = 'חסר שם.'); if (!a || (a === '__o' && !o)) return void (msg.textContent = 'חסר אזור.');
+  if (a !== '__o') return save(p, {n, t: '', a: a.includes(':') ? null : a, r: 'c', as: [a]}, box);
+  const id = 'u' + Date.now().toString(36);      // an area the site does not know yet: added to the list, without a border on the map
+  save(p, {n, t: '', a: id, r: 'c', as: [id]}, box, {id, name: o, color: '#3DDC97', reg: '', approx: 0});
+});
+async function open(){
+  const h = await (await fetch('./', {cache: 'no-store'})).text();
+  D = await decr(h.match(/id="blob"[^>]*>([^<]+)</)[1]); IT = await decr($('#items').textContent);
+  const [a, b] = await Promise.all([read(SLOT), read(FS)]); OV = a.o; M = b.o; $('#load').hidden = true; $('#login').hidden = true; $('#app').hidden = false; draw();
+}
+async function login(u, p){ const r = await fetch(H + 'login', {method: 'POST', headers: {'X-U': encodeURIComponent(u), 'X-P': encodeURIComponent(p)}}); if (!r.ok) throw r.status; K = (await r.json()).k; LS.set('rk_u', u); LS.set('rk_p', p); LS.set('rk', K); }
+const fail = () => { $('#load').hidden = false; $('#load').textContent = 'לא הצלחתי לטעון. בדוק את האינטרנט ורענן.'; };
+$('#lgo').onclick = async () => { $('#lm').textContent = ''; try { await login($('#lu').value.trim().toLowerCase(), $('#lp').value); } catch(e) { $('#lm').textContent = e === 401 ? 'שם או סיסמה לא נכונים.' : e === 429 ? 'יותר מדי ניסיונות. נסה עוד 15 דקות.' : 'אין חיבור. נסה שוב.'; return; } open().catch(fail); };
+(async () => { const u = LS.get('rk_u'), p = LS.get('rk_p'); if (u && p) { try { await login(u, p); return open().catch(fail); } catch(e) { if (e !== 401) return fail(); } } $('#load').hidden = true; $('#login').hidden = false; })();
+})();
+</script></body></html>
